@@ -44,6 +44,7 @@
         <li>Real-time APCA (Advanced Perceptual Contrast Algorithm) & WCAG 2.1 auditing.</li>
         <li>11-step perceptual tonal palette generator and spectral CVD simulation matrices.</li>
       </ul>
+      <p><b><a href="https://jonasmontero.com/colorust">Live demo</a></b></p>
       <p>
         <img src="https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="Wasm" />
@@ -104,6 +105,9 @@
 ## Connect
 
 <div align="center">
+  <a href="https://jonasmontero.com">
+    <img src="https://img.shields.io/badge/Website-jonasmontero.com-0284C7?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
   <a href="https://github.com/jonasmontero">
     <img src="https://img.shields.io/badge/GitHub-jonasmontero-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
